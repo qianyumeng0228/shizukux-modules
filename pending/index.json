@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": 1794469594,
+  "updatedAt": 1795656363,
   "submissions": [
     {
       "ticket": "t_mwcdsh4i_c74d8105",
@@ -191,6 +191,27 @@
       "issueUrl": "https://github.com/qianyumeng0228/shizukux-modules/issues/10",
       "reviewedAt": 1794469594,
       "reason": "测试"
+    },
+    {
+      "ticket": "t_mwwvfonl_726edd52",
+      "id": "busybox-ndk",
+      "version": "1.36.1",
+      "versionCode": 13614,
+      "name": "Busybox for Android NDK",
+      "author": "osm0sis @ xda-developers",
+      "description": "Static busybox binary for all Android architectures built with the NDK",
+      "nameZh": null,
+      "descriptionZh": null,
+      "tags": [],
+      "sourceRepo": null,
+      "sizeBytes": 9931688,
+      "sha256": "539d5ddbe17fad9e384e58d2a651489de025701f28020b60806df27970e32115",
+      "pendingPath": "pending/busybox-ndk-1.36.1.zip",
+      "submittedAt": 1795656362,
+      "submitterHash": "4ed8f72c1396ebaf",
+      "status": "pending",
+      "issueNumber": 11,
+      "issueUrl": "https://github.com/qianyumeng0228/shizukux-modules/issues/11"
     }
   ]
 }
