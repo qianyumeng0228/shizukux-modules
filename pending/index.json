@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": 1795656363,
+  "updatedAt": 1796942079,
   "submissions": [
     {
       "ticket": "t_mwcdsh4i_c74d8105",
@@ -212,6 +212,27 @@
       "status": "pending",
       "issueNumber": 11,
       "issueUrl": "https://github.com/qianyumeng0228/shizukux-modules/issues/11"
+    },
+    {
+      "ticket": "t_mxi4x1tg_85de19d0",
+      "id": "void_battery",
+      "version": "1.0",
+      "versionCode": 1,
+      "name": "VOID BATTERY",
+      "author": "VOID_ADB",
+      "description": "Battery life optimizer via ADB, no root. 50 functions in 7 tabs (Doze & sleep, background apps, network & radios, screen & sensors, system, charging & battery health, automation) + Balanced / Max saving / Night presets. Push notifications, alarms, calls, music and navigation stay reliable; every change is restored exactly. Smooth WebUI in 4 languages, game-safe, works together with the other VOID_ADB modules.",
+      "nameZh": null,
+      "descriptionZh": null,
+      "tags": [],
+      "sourceRepo": null,
+      "sizeBytes": 135109,
+      "sha256": "f22413000d19539cdf1e9ee12562a183db9be4a9bf6a0ae9d7e49e9d77cde946",
+      "pendingPath": "pending/void_battery-1.0.zip",
+      "submittedAt": 1796942078,
+      "submitterHash": "5c686969f1a791b5",
+      "status": "pending",
+      "issueNumber": 12,
+      "issueUrl": "https://github.com/qianyumeng0228/shizukux-modules/issues/12"
     }
   ]
 }
